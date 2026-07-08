@@ -1,0 +1,57 @@
+{
+  "unit_3": {
+    "title": "Unit 3",
+    "vocabulary": [
+      {"en": "apple", "zh": "苹果"},
+      {"en": "banana", "zh": "香蕉"},
+      {"en": "grapes", "zh": "葡萄"},
+      {"en": "orange", "zh": "橙子"},
+      {"en": "watermelon", "zh": "西瓜"},
+      {"en": "beans", "zh": "豆子 (复数)"},
+      {"en": "burger", "zh": "汉堡"},
+      {"en": "carrot", "zh": "胡萝卜"},
+      {"en": "egg", "zh": "鸡蛋"},
+      {"en": "rice", "zh": "大米"},
+      {"en": "fish", "zh": "鱼"}
+    ],
+    "sentences": [
+      {"en": "How many... are there?", "zh": "有多少……？"},
+      {"en": "A lot.", "zh": "有很多。"},
+      {"en": "There's...", "zh": "有一个……"},
+      {"en": "There are...", "zh": "有…… (复数)"},
+      {"en": "What's this...?", "zh": "这是什么...？"},
+      {"en": "Where are we?", "zh": "我们在哪里？"},
+      {"en": "You're my new friend.", "zh": "你是我新朋友。"}
+    ],
+    "text_dialogue": [
+      {"speaker": "Jim", "en": "Six yellow bananas... Where are they?", "zh": "六根黄香蕉……它们在哪儿？"},
+      {"speaker": "Jenny", "en": "Green grapes for you, Jim.", "zh": "这些绿葡萄给你，吉姆。"},
+      {"speaker": "Song", "en": "There's rice, there's rice, rice, rice, rice.", "zh": "有米饭，有米饭，米饭，米饭，米饭。"},
+      {"speaker": "Rabbit", "en": "It's time for breakfast. I'm very hungry.", "zh": "该吃早餐了。我非常饿。"},
+      {"speaker": "Mr. Brown", "en": "Hey! Stop that!", "zh": "嘿！快停下！"},
+      {"speaker": "Mr. Brown", "en": "Thank you for saying sorry.", "zh": "谢谢你向我道歉。"},
+      {"speaker": "Jim & Jenny", "en": "Friendly, Friendly. We're the Friendly family. Cameron, Jim and Jenny. Cameron's one of the family. Friendly.", "zh": "友好，友好。我们是友好（弗伦德里）家庭。卡梅伦、吉姆和珍妮。卡梅伦是家庭的一员。友好。"},
+      {"speaker": "Frida", "en": "Hello Cameron!", "zh": "你好，卡梅伦！"},
+      {"speaker": "Cameron", "en": "Oooh! Yes, I'm Cameron. That's my name.", "zh": "噢！是的，我是卡梅伦。那是我的名字。"},
+      {"speaker": "Frida", "en": "Yes, you're Cameron! He's Jim, she's Jenny, she's Mum... and he's Dad.", "zh": "是的，你是卡梅伦！他是吉姆，她是珍妮，她是妈妈……他是爸爸。"},
+      {"speaker": "Cameron", "en": "And, it's my boat. Er, beans and grapes, Frida?", "zh": "还有，这是我的船。呃，弗里达，你要吃豆子和葡萄吗？"},
+      {"speaker": "Frida", "en": "Er, no thanks. Caw! Come with me!", "zh": "呃，不用了谢谢。咔——！跟我来！"},
+      {"speaker": "Cameron", "en": "What's this, Frida? Where are we?", "zh": "这是什么，弗里达？我们在哪里？"},
+      {"speaker": "Frida", "en": "Come with me and look.", "zh": "跟我来看看。"},
+      {"speaker": "Cameron", "en": "Oooh, look! How many fish are there?", "zh": "噢，看！那儿有多少条鱼？"},
+      {"speaker": "Frida", "en": "There are a lot of fish, Cameron.", "zh": "那儿有很多鱼，卡梅伦。"},
+      {"speaker": "Frida", "en": "Here! Look! There's one for you... and... one for me.", "zh": "在这儿！看！给你一条……我也有一条。"},
+      {"speaker": "Cameron", "en": "You're my new friend, Frida.", "zh": "你是我的新朋友，弗里达。"}
+    ],
+    "phonics": [
+      {"word": "boat"},
+      {"word": "cat"},
+      {"word": "banana"},
+      {"word": "burger"},
+      {"word": "carrot"},
+      {"word": "book"},
+      {"word": "crayon"},
+      {"word": "beans"}
+    ]
+  }
+}

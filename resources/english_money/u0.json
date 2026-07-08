@@ -1,0 +1,36 @@
+{
+  "unit_0": {
+    "title": "Unit 0",
+    "vocabulary": [
+      {"en": "Jenny", "zh": "珍妮"},
+      {"en": "Jim", "zh": "吉姆"},
+      {"en": "Cameron", "zh": "卡梅伦"},
+      {"en": "bird", "zh": "鸟"},
+      {"en": "boat", "zh": "小船"},
+      {"en": "book", "zh": "书"},
+      {"en": "bus", "zh": "公共汽车"},
+      {"en": "cat", "zh": "猫"},
+      {"en": "yellow", "zh": "黄色"},
+      {"en": "orange", "zh": "橙色"},
+      {"en": "purple", "zh": "紫色"},
+      {"en": "red", "zh": "红色"},
+      {"en": "blue", "zh": "蓝色"},
+      {"en": "green", "zh": "绿色"}
+    ],
+    "sentences": [
+      {
+        "en": "Hello. I'm (Jenny / Jim).",
+        "zh": "你好。我是 (Jenny / Jim)。"
+      }
+    ],
+    "text_dialogue": [
+      {"speaker": "Bus driver", "en": "Hello.", "zh": "你好。"},
+      {"speaker": "Mr & Mrs Friendly", "en": "Hello.", "zh": "你好。"},
+      {"speaker": "Jim", "en": "Hello, Mum.", "zh": "你好，妈妈。"},
+      {"speaker": "Mum", "en": "Hello, Jim.", "zh": "你好，吉姆。"},
+      {"speaker": "Jenny", "en": "Hello, Dad.", "zh": "你好，爸爸。"},
+      {"speaker": "Dad", "en": "Hello, Jenny.", "zh": "你好，珍妮。"},
+      {"speaker": "Cameron", "en": "Hello. I'm Cameron.", "zh": "你好。我是卡梅伦。"}
+    ]
+  }
+}
